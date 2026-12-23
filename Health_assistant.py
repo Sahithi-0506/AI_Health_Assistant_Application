@@ -12,6 +12,15 @@ api_key = os.getenv("GROQ_API_KEY")
 st.set_page_config(page_title="Health Chatbot", 
                    page_icon="🏥🚑")
 
+# Header with two logos
+col1, col2, col3 = st.columns([1, 4, 1])
+
+with col1:
+    st.image("innomatics_logo.png", width=200)
+
+with col3:
+    st.image("vishnu_logo.jpg", width=200)
+
 st.title("🚑 Health Chatbot")
 st.caption("Welcome to the Health Chatbot! Ask me anything about health and wellness.")
 
